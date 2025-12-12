@@ -1,0 +1,135 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<img src="img/banner.png" class = "img-fluid" alt="banner image">
+
+<h1>AC Milan</h1>
+
+<p class="fs-4">AC Milan is one of the most successful and historic football clubs in the world, founded in 1899. Known for their distinctive red and black colors, they’ve built a legacy on elite defending, tactical innovation, and European dominance. Milan has won 19 Serie A titles and is one of the top clubs in Europe with 7 Champions League/European Cup titles, thanks to legendary eras such as the Sacchi “Immortals,” Capello’s dominant 90s teams, and Ancelotti’s 2000s giants. The club has produced or shaped iconic players like Maldini, Baresi, Van Basten, Kaká, Pirlo, and Shevchenko. After periods of decline in the 2010s, Milan has resurged in recent years, returning to the Champions League and winning the 2021–22 Serie A title.</p>
+
+<hr class="my-4">
+
+<h1>Iconic Eras</h1>
+
+<div id="milanLegends" class="carousel slide">
+    <!-- Made the indicators as requested to allow the user to see and select a specific slide, connected the button with the id using data-bs-target-->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#milanLegends" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#milanLegends" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#milanLegends" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <!-- Each item contains a image and a bit of text-->
+        <div class="carousel-item active">
+            <img src="img/2eg186x-e1643379752491.png" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block" style="text-shadow: 2px 2px 2px black">
+                <h3>The Immortals(1988-1990)</h3>
+                <p class="fs-4">They played revolutionary high-pressing, collective football, won back-to-back European Cups (1989, 1990), and went 58 league matches unbeaten.</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="img/2022.11.13-interna-OTD-Ancelotti-3.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block" style="text-shadow: 2px 2px 2px black">
+                <h3>Ancelotti’s Golden Era(2001-2009).</h3>
+                <p class="fs-4">His side combined tactical discipline with attacking elegance, winning two Champions League titles (2003, 2007) and reaching three finals in five years. Known for stability, technical excellence, and big-match mentality, Ancelotti’s Milan is regarded as one of the era’s most balanced and successful teams.</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="img/ac-milan-serie-a-title.png" class="d-block w-100" alt="...">
+            <!-- Moved to the left side of the image as shown in the example using text-start-->
+            <div class="carousel-caption d-none d-md-block text-start" style="text-shadow: 2px 2px 2px black">
+                <h3>The Reborn Champions</h3>
+                <p class="fs-4">AC Milan’s 2021–22 season saw them win the Serie A title (their 19th) — their first since 2011 — under Stefano Pioli, finishing top with a club-record 86 points.</p>
+            </div>
+        </div>
+    </div>
+    <!-- Button classes for the arrows on the carousel to go back and forth from the slides-->
+    <button class="carousel-control-prev" type="button" data-bs-target="#milanLegends" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#milanLegends" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+
+<hr class="my-4">
+
+<h1>Iconic Players</h1>
+
+<div class="row">
+<div class="col-7">
+    <h3> Paolo Maldini. <span class="text-secondary">The Eternal Rossonero.</span></h3>
+    <p class="fs-5"> Paolo Maldini is widely regarded as one of the greatest defenders in football history and the ultimate symbol of AC Milan. Born in 1968, he spent his entire 25-year professional career (1985–2009) with Milan, making over 900 appearances and winning an extraordinary list of trophies: 7 Serie A titles, 5 Champions League titles, and numerous domestic and international cups. Maldini was known for his elegance, intelligence, positioning, and versatility—mastering both left-back and center-back roles. He rarely relied on aggression; instead, he defended with timing, anticipation, and impeccable technique. His leadership, professionalism, and longevity helped set the standard for generations.</p>
+</div>
+<div class="col-5">
+    <img src="img/maldini.png" class="img-fluid" alt="...">
+</div>
+    
+</div>
+
+<hr class="my-4">
+
+<div class="row">
+<div class="col-7">
+    <img src="img/kaka.png" class="img-fluid" alt="">
+</div>
+<div class="col-5">
+    <h3>Ricardo Kaka. <span class="text-secondary">The Golden Maestro.</span></h3>
+    <p class="fs-5">Ricardo Kaká is one of the most gifted attacking midfielders of his generation, celebrated for his graceful style, explosive pace, and ability to decide big matches with moments of brilliance. Born in 1982, he joined AC Milan in 2003 and quickly became the team’s creative heartbeat. His peak came in 2007, when he led Milan to the Champions League title with a series of extraordinary performances and won the Ballon d’Or, becoming the last player to win it before the Messi–Ronaldo era.Kaká was known for his elegant dribbling, long strides, incisive passing, and clinical finishing. Despite later injuries and moves to Real Madrid, MLS, and Brazil, his time at Milan remains iconic.Overall, Kaká is remembered as a virtuoso playmaker whose mix of flair, humility, and intelligence made him one of world football’s most beloved stars.</p>
+</div>
+</div>
+
+<hr class="my-4">
+
+<div class="row">
+<div class="col-7">
+    <h3>Marco Van Basten. <span class="text-secondary">The Swan of Milan.</span></h3>
+    <p class="fs-5">Marco van Basten is regarded as one of the greatest strikers in football history, known for his elegance, athleticism, and extraordinary technical ability. Born in 1964, he joined AC Milan in 1987, becoming a central figure of the legendary late-80s/early-90s team under Arrigo Sacchi. With Milan, he won three Ballon d’Or awards, three Serie A titles, and two European Cups, forming a devastating trio with fellow Dutch stars Ruud Gullit and Frank Rijkaard.</p>
+</div>
+<div class="col-5">
+    <img src="img/vanbasten.png" class="img-fluid" alt="">
+</div>
+</div>
+
+<hr class="my-4">
+
+<div class="row">
+<div class="col-7">
+    <img src="img/gullit.png" class="img-fluid" alt="">
+</div>
+<div class="col-5">
+    <h3>Ruud Gullit. <span class="text-secondary">The Dutch Powerhouse.</span></h3>
+    <p class="fs-5">Ruud Gullit is a legendary Dutch footballer known for his versatility, strength, and skill. Born in 1962, he played for AC Milan during the late 1980s and early 1990s, forming a formidable partnership with Marco van Basten and Frank Rijkaard. Gullit's leadership and dynamic playing style helped Milan secure multiple Serie A titles and European Cups. His charisma and talent made him one of the most iconic figures in football history.</p>
+</div>
+</div>
+
+<hr class="my-4">
+
+<div class="row">
+<div class="col-7">
+    <h3>Andriy Shevchenko. <span class="text-secondary">The Ukrainian Sniper.</span></h3>
+    <p class="fs-5">Andriy Shevchenko is one of the most prolific strikers of the modern era and a true AC Milan icon. Born in 1976, he joined Milan in 1999 and quickly became the centerpiece of their attack, combining explosive pace, intelligent movement, and world-class finishing. Shevchenko scored over 170 goals for the club, winning the 2003 Champions League, the 2004 Ballon d’Or, and multiple domestic trophies.</p>
+</div>
+<div class="col-5">
+    <img src="img/shevchenko.png" class="img-fluid" alt="">
+</div>
+</div>
+
+<hr class="my-4">
+
+<div class="row">
+<div class="col-7">
+    <img src="img/baresi.png" class="img-fluid" alt="">
+</div>
+<div class="col-5">
+    <h3>Franco Baresi. <span class="text-secondary">The Guardian of Milan.</span></h3>
+    <p class="fs-5">Franco Baresi is an iconic Italian defender renowned for his leadership, tactical intelligence, and loyalty to AC Milan. Born in 1960, he spent his entire career at Milan, captaining the team to numerous Serie A titles and European Cups. Baresi's defensive prowess and ability to read the game made him one of the greatest defenders in football history, earning him a place among Milan's all-time legends.</p>
+</div>
+</div>
+
